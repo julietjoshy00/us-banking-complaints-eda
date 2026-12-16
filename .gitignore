@@ -1,4 +1,6 @@
 # Byte-compiled / optimized / DLL files
+*.csv
+!data/sample_cfpb_complaints_5000.csv
 __pycache__/
 *.py[codz]
 *$py.class
