@@ -1,4 +1,3 @@
-# us-banking-complaints-eda
 # US Consumer Banking Complaints: Risk Hotspots (CFPB, 2025-2026)
 
 Exploratory data analysis of 640,239 consumer complaints about banks, cards and loans, published by the US Consumer Financial Protection Bureau (CFPB). Built in Python as a final project for an AI-driven data analytics course.
